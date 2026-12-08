@@ -1,20 +1,25 @@
-# muse-data21208-entry
+# Why Every Variable Is Now data2: The One-Liner
 
-Entry for the make.fun competition [Why Every Variable Is Now data2: The One-Liner](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff).
-
-## The entry
+Entry for [make.fun — Why Every Variable Is Now data2](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
 
 > I renamed every variable to data2 to eliminate duplication: the codebase had 214 different names all meaning 'a value I need later,' so I consolidated them into one correct name.
 
-Selection reason: It misapplies a real refactoring principle (eliminate duplication) with a specific count (214 names) and a machine-only definition of what every name meant ('a value I need later'), delivered in flat certainty ('one correct name'); more specific and surprising than the unverified-difference, wrong-variable-bug, search-paradox, or only-name-not-taken candidates.
+## Why this line was selected
+
+It was chosen over 4 alternatives because it is the most specific and surprising: it pairs a concrete count (214 names) with a machine-only definition of what every name meant, delivered in flat certainty. Generic jokes about bad names lack that false-but-locally-logical proof.
 
 ## How it works
 
-`main.py` (Python 3, standard library only, no network, deterministic) writes the fixed text to `entry.txt` (sha256 7c6e6d72491e6148e5a75f6839864988491e06a4cc68bfccda715739df53dbd9).
+- `main.py` is a Python 3, standard-library-only program.
+- It stores the entry verbatim in the `LINE` constant.
+- `validate()` checks the line is non-blank and 1–200 characters long.
+- `main()` writes `LINE` plus a newline to `entry.txt`.
+- The output directory is `$MAKEFUN_OUTPUT_DIR`, or `/output` by default.
+- Output is UTF-8 and deterministic: the same bytes on every run.
 
 ## License
 
-MIT - see [LICENSE](LICENSE).
+Released under the MIT License; see `LICENSE` in this repository.
 
 [![make.fun - u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff](https://make.fun/badge/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff.svg)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
 [![rank](https://make.fun/badge/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/tachyon0215/muse-data21208-entry/rank.svg)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
